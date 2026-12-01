@@ -224,7 +224,7 @@ está registrada en Google Cloud».
 4. *Credenciales → Crear credenciales → ID de cliente de OAuth* → tipo **Android**:
    - Nombre del paquete: `cl.rothmund.frambitacora`
    - Huella SHA-1 de la llave de firma (la de los secretos `ANDROID_KEYSTORE_*`):
-     `A0:94:AE:C8:0A:2B:32:82:0C:7E:34:63:3D:B2:6F:B7:7F:BC:B8:F1`
+     `38:37:96:66:EC:97:7F:1D:E4:0C:E7:23:22:69:28:41:4C:56:3D:A4`
 5. No hay que copiar nada a la app: Google la reconoce por el paquete y la huella.
 6. Para la versión web (etapa 5): otro *ID de cliente de OAuth* tipo **Aplicación web**
    con el origen autorizado `https://djuaqo-rothmund.github.io`. Ambos clientes, en el
